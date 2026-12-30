@@ -1,0 +1,29 @@
+{
+  "site": "fuugu-foamingtoiletcleaner",
+  "dashes": 0,
+  "em_dashes": 0,
+  "en_dashes": 0,
+  "spaced_hyphens": 0,
+  "banned_count": 0,
+  "banned_hits": [],
+  "missing_stops_count": 0,
+  "missing_stops_sample": [],
+  "prefix_dupes": [],
+  "excl_in_p": 0,
+  "missing_imgs": [],
+  "max_sibling_overlap": 6.73,
+  "sibling_overlaps": {
+    "fuugufoamingtoiletcleaner": 5.68,
+    "en-fuugu": 6.14,
+    "eng-fuugu": 6.73,
+    "us-fuugu": 6.09,
+    "usa-fuugu": 6.14
+  },
+  "identical_sents": {
+    "eng-fuugu": [
+      "regular price 1795bag today from 541bag get your discounted offer now package contents whats in the box",
+      "official checkout what happens after i click the fuugu foaming toilet cleaner buy now button"
+    ]
+  },
+  "word_count": 2241
+}
